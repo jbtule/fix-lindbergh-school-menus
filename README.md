@@ -4,7 +4,7 @@
 · built with [Claude Code](https://claude.com/claude-code)
 
 <!-- menu-badges:start -->
-[![menus through: December 2026](https://img.shields.io/badge/menus_through-December_2026-2e7d32)](https://lindbergh-school-menus-unofficial.asset-data.stream/status)
+[![menus through: January 2027](https://img.shields.io/badge/menus_through-January_2027-2e7d32)](https://lindbergh-school-menus-unofficial.asset-data.stream/status)
 [![checked: December 2026](https://img.shields.io/badge/checked-December_2026-lightgrey)](https://lindbergh-school-menus-unofficial.asset-data.stream/status)
 <!-- menu-badges:end -->
 
