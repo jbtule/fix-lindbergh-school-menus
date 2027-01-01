@@ -5,7 +5,7 @@
 
 <!-- menu-badges:start -->
 [![menus through: January 2027](https://img.shields.io/badge/menus_through-January_2027-2e7d32)](https://lindbergh-school-menus-unofficial.asset-data.stream/status)
-[![checked: December 2026](https://img.shields.io/badge/checked-December_2026-lightgrey)](https://lindbergh-school-menus-unofficial.asset-data.stream/status)
+[![checked: January 2027](https://img.shields.io/badge/checked-January_2027-lightgrey)](https://lindbergh-school-menus-unofficial.asset-data.stream/status)
 <!-- menu-badges:end -->
 
 A static, mobile-friendly menu viewer for Lindbergh School District (Missouri),
